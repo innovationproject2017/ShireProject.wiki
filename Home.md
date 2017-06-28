@@ -7,6 +7,7 @@ For XLR8 library installation follow steps on: http://www.aloriumtech.com/xlr8-q
 For Adafruit Neopixel installation: https://learn.adafruit.com/adafruit-neopixel-uberguide/arduino-library-installation
 
 For easy access to Git repository:
+You can use GUI/webpage or command line. If you want to use command-line, follow these steps:
 1) Download Git from: https://git-scm.com/downloads
 2) Using command prompt - change the configuration following instructions on: https://help.github.com/articles/setting-your-username-in-git/
 Change it to your Git username and email.
