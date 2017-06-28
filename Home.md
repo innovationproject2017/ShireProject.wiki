@@ -26,5 +26,5 @@ If your branch exists, to switch to it type:
 Few tips:
 1) Raise issues with correct label(help wanted,bug etc).
 2) Add comments on an issue in case you discover information that might help solving that issue.
-3) If you are done with your issue, check the issues page to take up new ones/help with an existing ones.
+3) If you are done with your issue, close that issue and check the Issues page to take up new ones/help with an existing ones.
 4) Add new pages/info to this wiki!
