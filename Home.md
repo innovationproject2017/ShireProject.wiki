@@ -5,6 +5,7 @@ Installations required if you are working on code:
 2) XLR8, Adafruit nRF51, Adafruit Neopixel and XLR8 Neopixel libraries
 For XLR8 library installation follow steps on: http://www.aloriumtech.com/xlr8-quickstart/
 For Adafruit Neopixel installation: https://learn.adafruit.com/adafruit-neopixel-uberguide/arduino-library-installation
+For Adafruit Bluetooth LE nRF51: https://learn.adafruit.com/adafruit-bluefruit-le-shield/software
 
 For easy access to Git repository:
 You can use GUI/webpage or command line. If you want to use command-line, follow these steps:
