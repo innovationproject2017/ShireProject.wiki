@@ -22,7 +22,9 @@ If your branch exists, to switch to it type:
 > git checkout <your_branch_name>
 6) To push your work to the repository, type:
 > git add <file/directory_name>
+
 > git commit -m "short message with listing changes made"
+
 > git push origin <your_branch_name>
 
 Code:
