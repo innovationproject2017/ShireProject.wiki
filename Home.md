@@ -26,9 +26,9 @@ If your branch exists, to switch to it type:
 > git push origin <your_branch_name>
 
 Code:
-1) To begin with understand some of the example codes that come with the XLR8, Bluetooth LE shield and Neopixel libraries, to open these example codes:
-> Open Arduino IDE
-> Click on File -> Examples
+1) To begin with, understand some of the example codes that come with the XLR8, Bluetooth LE shield and Neopixel libraries, to open these example codes:
+> Open Arduino IDE,
+> Click on File -> Examples, 
 > <device_name(eg: Adafruit BluetoothLE nRF51)> -> example code 
 2) To control the neopixel using Bluetooth:
 > Download code located at the end of this page: https://learn.adafruit.com/adafruit-bluefruit-le-shield/controller
