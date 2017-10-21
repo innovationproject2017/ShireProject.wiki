@@ -25,6 +25,19 @@ If your branch exists, to switch to it type:
 > git commit -m "short message with listing changes made"
 > git push origin <your_branch_name>
 
+Code:
+1) To begin with understand some of the example codes that come with the XLR8, Bluetooth LE shield and Neopixel libraries, to open these example codes:
+> Open Arduino IDE
+> Click on File -> Examples
+> <device_name(eg: Adafruit BluetoothLE nRF51)> -> example code 
+2) To control the neopixel using Bluetooth:
+> Download code located at the end of this page: https://learn.adafruit.com/adafruit-bluefruit-le-shield/controller
+> Change the code: Update the NUM_PIXELS to the number of neopixels you are using
+> Download the "Bluefruit LE" app on your phone
+> Program XLR8 with code
+> Open the app, look for the Adafruit LE shield and connect to it as a "controller"
+> Open the "color picker" or "control pad" to send different colors or different patterns to the neopixel strand respectively
+ 
 Few tips:
 1) Raise issues with correct label(help wanted,bug etc).
 2) Add comments on an issue in case you discover information that might help solving that issue.
