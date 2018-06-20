@@ -5,7 +5,9 @@ Refer to the links below to get more information about components used in the pr
 2) Neopixel LED Controller datasheet: https://cdn-shop.adafruit.com/product-files/1138/SK6812+LED+datasheet+.pdf OR https://cdn-shop.adafruit.com/datasheets/WS2812.pdf
 
 3) Arduino:
+
    a) Arduino Create (Getting started): https://create.arduino.cc/getting-started
+
    b) Arduino Language reference: https://www.arduino.cc/reference/en/
 
 4) XLR8: http://www.aloriumtech.com/xlr8/
