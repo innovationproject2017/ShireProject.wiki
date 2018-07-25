@@ -18,6 +18,7 @@ Refer to the links below to get more information about components used in the pr
 
 7) Adafruit bluetooth(Bluefruit LE) shield: https://learn.adafruit.com/adafruit-bluefruit-le-shield/overview
 
+   a. BLE shield guide: https://cdn-learn.adafruit.com/downloads/pdf/adafruit-bluefruit-le-shield.pdf 
 
 
 
