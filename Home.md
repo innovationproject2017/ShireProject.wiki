@@ -15,7 +15,7 @@ You can use GUI/webpage or command line.
 To Use GitHub Desktop, follow these steps:
 1) Clone the Repository
 
-1.1) Go to https://desktop.github.com/ and download the desktop app (may need to go to Employee Hotspot Wifi)
+1.1) Go to https://desktop.github.com/ and download the desktop app (may need to change Wifi to access)
 
 1.2) Sign into GitHub Account
 
