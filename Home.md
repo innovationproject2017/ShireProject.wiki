@@ -14,16 +14,25 @@ You can use GUI/webpage or command line.
 
 To Use GitHub Desktop, follow these steps:
 1) Clone the Repository
+
 1.1) Go to https://desktop.github.com/ and download the desktop app (may need to go to Employee Hotspot Wifi)
+
 1.2) Sign into GitHub Account
+
 1.3) Go to File -> Clone Repository (This will bring up a pop window)
-1.4) Go to the URL tab, copy this URL (https://github.com/innovationproject2017/ShireProject) into the URL text box, and leave the local path as the default (take note of the local path for future reference) 
+
+1.4) Go to the URL tab, copy this URL (https://github.com/innovationproject2017/ShireProject) into the URL text box, and leave the local path as the default (take note of the local path for future reference)
+ 
 1.5) Click the "Clone" button to clone the project to your local machine
 
 2) Creating a branch
+
 2.1) Make sure you have the Shire Project as the current repository selected on the left side of the main page of GitHub Desktop App
+
 2.2) Selecting the current branch section on the main page
+
 2.3) In the filter textbox, type a name for the branch you want to create (preferably one similar to your git username or windows username)
+
 2.4) All done!
 
 
